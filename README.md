@@ -1,4 +1,4 @@
-# Placement Project
+
 
 1. Clean Way — Street Sanitation Reporting System
 2. Smart College Canteen Management System
