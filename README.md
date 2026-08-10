@@ -1,6 +1,4 @@
-# Placement Projects
-
-This package contains two resume projects:
+# Placement Project
 
 1. Clean Way — Street Sanitation Reporting System
 2. Smart College Canteen Management System
@@ -44,5 +42,3 @@ Smart Canteen staff:
 staff@canteen.com
 staff123
 
-## Important
-This is a placement/demo version. Passwords are stored as plain text for simplicity. For a production system, use password hashing (bcrypt), authentication tokens/JWT, validation, authorization middleware, environment variables, and a production database.
